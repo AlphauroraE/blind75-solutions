@@ -7,5 +7,5 @@ Working through the Blind 75 LeetCode problem set to prepare for technical inter
 
 | # | Problem | Difficulty | Pattern | Date Solved |
 |---|---------|-----------|---------|-------------|
-| 1 | Two Sum | Easy | Hash Map | |
-| 2 | Best Time to Buy and Sell Stock | Easy | Greedy | |
+| 1 | Contains Duplicate | Easy | Array, Hash Map, Sorting | |
+| 2 | Valid Anagram | Easy | Hash Map, String, Sorting | |
